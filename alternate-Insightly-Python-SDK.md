@@ -1,0 +1,1 @@
+Our lead engineer wrote a streamlined Insightly Python SDK because we were getting multiple errors in different cases e.g. character encoding errors, etc..  Please see the repository here:  https://github.com/msanjaq/insightly-python-sdk
